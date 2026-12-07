@@ -1,0 +1,8 @@
+# Local data and model artifacts
+Spotifydata.zip
+dataset.csv
+tracks_clean*.csv
+*.joblib
+.ipynb_checkpoints/
+__pycache__/
+.venv/
